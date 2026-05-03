@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Treasure Hunt Map</title>
+<!--stili hartes&mesazhit-->
+   
+  <style>
+    #map {
+      height: 500px;
+      width: 100%;
+    }
+
+    #message {
+      margin-top: 10px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Treasure Hunt</h2>
+<div id="map"></div><!--shfaqja hartes-->
+<div id="message">Per te filluar kliko harten</div>
+
+<script src="script.js"></script>
+
+<!--api key ,callback per thirrjen funx initmap per ngarkimin hartes-->
+<script async 
+  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCLLsMOGM9_uFJLC-YmAsf2mEgZWp9dWsE&callback=initMap">
+</script>
+
+</body>
+</html>
